@@ -11,7 +11,7 @@
 
 |アーキテクチャ  |対応範囲  |
 |---|---|
-|[Web Application](../web-application)  |○  |
+|[Web Application](web-application)  |○  |
 |ウェブサービス  |×  |
 |バッチアプリケーション |○ |
 |メッセージング |× |
