@@ -11,8 +11,9 @@
 
 |アーキテクチャ  |対応範囲  |
 |---|---|
-|[Web Application](web-application)  |○  |
+|[アプリケーション全体構成](core) |○ |
+|[Web Application](web-application)  |○ |
 |ウェブサービス  |×  |
 |バッチアプリケーション |○ |
 |メッセージング |× |
-
+|[共通処理方式](common) |○ |
